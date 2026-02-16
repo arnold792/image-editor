@@ -1,0 +1,35 @@
+
+# Build files
+*.o
+*.obj
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Directories
+bin/
+build/
+built/
+cmake/
+CMakeFiles/
+Makefile
+CMakeCache.txt
+install_manifest.txt
+cmake_install.cmake
+
+# IDE
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.user
+
+# Mac
+.DS_Store
+
+# Misc
+*.swp
+*~
